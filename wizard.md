@@ -7,7 +7,7 @@ category: system
 version: 0.1.3
 summary: Receive Apple Health data from your iPhone via the Health Auto Export app over Tailscale, for Health and your other apps.
 tags: [data]
-license: GPL-3.0-only
+license: MIT
 icon: icon.png
 source: https://github.com/oscarhenrycollins/wizard-apple-health
 runtime:
