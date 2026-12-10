@@ -4,7 +4,7 @@ id: wizard-apple-health
 name: Apple Health
 type: external
 category: system
-version: 0.1.4
+version: 0.1.5
 summary: Receive Apple Health data from your iPhone via the Health Auto Export app over Tailscale, for Health and your other apps.
 tags: [data]
 license: MIT
